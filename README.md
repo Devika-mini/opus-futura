@@ -13,6 +13,7 @@ run.bat
 ```
 
 The script will:
+
 1. Verify Python is installed
 2. Create a virtual environment (`env/`)
 3. Install all dependencies
@@ -43,13 +44,13 @@ app/
 
 ### Stack
 
-| Layer        | Technology                          |
-|--------------|-------------------------------------|
-| Framework    | FastAPI                             |
-| ORM          | SQLModel (SQLite)                   |
-| Templates    | Jinja2                              |
-| Frontend     | Bootstrap 5 + Alpine.js + HTMX (CDN)|
-| Server       | Uvicorn                             |
+| Layer     | Technology                           |
+| --------- | ------------------------------------ |
+| Framework | FastAPI                              |
+| ORM       | SQLModel (SQLite)                    |
+| Templates | Jinja2                               |
+| Frontend  | Bootstrap 5 + Alpine.js + HTMX (CDN) |
+| Server    | Uvicorn                              |
 
 ### Key conventions
 

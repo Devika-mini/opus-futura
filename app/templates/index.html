@@ -1,10 +1,9 @@
-{% extends "base.html" %}
-
-{% block title %}Items — Opus Futura{% endblock %}
-
-{% block content %}
-<div x-data="{ lastRefreshed: new Date().toLocaleTimeString(), showTimestamps: true }">
-    <div class="d-flex justify-content-between align-items-center mb-3">
+{% extends "base.html" %} {% block title %}Items — Opus Futura{% endblock %} {%
+block content %}
+<div
+  x-data="{ lastRefreshed: new Date().toLocaleTimeString(), showTimestamps: true }"
+>
+  <div class="d-flex justify-content-between align-items-center mb-3">
     <h1>Items</h1>
     <div class="d-flex align-items-center gap-2">
       <small class="text-muted">
@@ -20,8 +19,7 @@
         class="btn btn-sm btn-outline-info"
         @click="showTimestamps = !showTimestamps"
         x-text="showTimestamps ? 'Hide' : 'Show' + ' Timestamps'"
-      >
-      </button>
+      ></button>
     </div>
   </div>
 
@@ -40,7 +38,9 @@
         <td>{{ item.id }}</td>
         <td>{{ item.name }}</td>
         <td>{{ item.value }}</td>
-        <td x-show="showTimestamps">{{ item.created_at.strftime('%Y-%m-%d %H:%M:%S') }}</td>
+        <td x-show="showTimestamps">
+          {{ item.created_at.strftime('%Y-%m-%d %H:%M:%S') }}
+        </td>
       </tr>
       {% else %}
       <tr>

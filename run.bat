@@ -27,6 +27,11 @@ echo Updating pip and installing dependencies...
 python -m pip install --quiet --upgrade pip
 python -m pip install --quiet -r requirements.txt
 
+:: ---- Auto-formatting Setup ----
+echo Checking developer tools...
+call pip install --quiet pre-commit
+call pre-commit install > nul
+
 REM ---- Port check & fallback ----
 set PORT=8000
 
