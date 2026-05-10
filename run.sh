@@ -101,4 +101,4 @@ cleanup() {
 }
 trap cleanup SIGINT SIGTERM
 
-uvicorn main:app --reload --port "$PORT"
+uvicorn app.main:app --reload --port "$PORT"

@@ -76,6 +76,6 @@ echo.
 echo ============================================
 echo.
 
-uvicorn main:app --reload --port %PORT%
+uvicorn app.main:app --reload --port %PORT%
 
 pause
