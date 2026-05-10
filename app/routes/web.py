@@ -8,7 +8,16 @@ router = APIRouter()
 
 
 @router.get("/")
-def home(request: Request, session: Session = Depends(get_session)):
+def home(request: Request):
+    return request.app.state.templates.TemplateResponse(
+        request,
+        "opus_futura_home.html",
+        {},
+    )
+
+
+@router.get("/items")
+def items_page(request: Request, session: Session = Depends(get_session)):
     items = session.exec(select(Item)).all()
     return request.app.state.templates.TemplateResponse(
         request,
@@ -17,7 +26,7 @@ def home(request: Request, session: Session = Depends(get_session)):
     )
 
 
-@router.get("/items")
-def list_items(session: Session = Depends(get_session)):
+@router.get("/api/items")
+def list_items_api(session: Session = Depends(get_session)):
     items = session.exec(select(Item)).all()
     return items

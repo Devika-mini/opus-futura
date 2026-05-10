@@ -52,6 +52,10 @@ app/
 | Frontend  | Bootstrap 5 + Alpine.js + HTMX (CDN) |
 | Server    | Uvicorn                              |
 
+### Design
+
+- **Mobile-first** — all UI targets small screens first. Use Bootstrap responsive utilities, avoid fixed widths, ensure touch-friendly targets (min 44px).
+
 ### Key conventions
 
 - **Package-based monolith** — all source lives under `app/`, imports use the `app.` prefix (e.g. `from app.core.database import engine`).
