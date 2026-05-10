@@ -8,8 +8,9 @@ build/
 # Virtual environment
 env/
 
-# Pre-commit cache
+# Pre-commit cache / node artifacts
 .pre-commit-cache/
+node_modules/
 
 # IDE / editors
 .vscode/
